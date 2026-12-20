@@ -1,4 +1,4 @@
-name:.github/workflows/ Build APK.
+name: Build APK.
 
 on:
   push:
